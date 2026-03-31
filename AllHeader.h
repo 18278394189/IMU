@@ -20,6 +20,7 @@
 #include "delay.h"
 #include "bsp.h"
 #include "usart.h"
+#include "hc05.h"
 
 /* 外设驱动和扩展定时器模块 */
 #include "imu_uart_driver.h"

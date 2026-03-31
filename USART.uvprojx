@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\USER;..\CMSIS;..\FWLib\inc;..\BSP;..\BSP\Delay;..\BSP\Usart1;..\BSP\Timer;..\BSP\mcu_model</IncludePath>
+              <IncludePath>..\USER;..\CMSIS;..\FWLib\inc;..\BSP;..\BSP\Delay;..\BSP\Usart1;..\BSP\Timer;..\BSP\mcu_model;..\BSP\HC05</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -587,6 +587,16 @@
               <FileName>imu_uart_driver.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\BSP\mcu_model\imu_uart_driver.c</FilePath>
+            </File>
+            <File>
+              <FileName>hc05.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\HC05\hc05.c</FilePath>
+            </File>
+            <File>
+              <FileName>hc05.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\BSP\HC05\hc05.h</FilePath>
             </File>
           </Files>
         </Group>

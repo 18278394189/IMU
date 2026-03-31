@@ -11,6 +11,7 @@
                 "f:\\IMU\\USART\\BSP\\Usart1",
                 "f:\\IMU\\USART\\BSP\\Timer",
                 "f:\\IMU\\USART\\BSP\\mcu_model",
+                "f:\\IMU\\USART\\BSP\\HC05",
                 "f:\\IMU\\USART\\FWLib\\src"
             ],
             "defines": [
