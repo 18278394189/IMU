@@ -54,6 +54,7 @@ void PendSV_Handler(void)
  
 void SysTick_Handler(void)
 {
+  TimeBase_OnTick();
 }
 
 /* 外设中断处理函数可在此文件继续扩展 */
