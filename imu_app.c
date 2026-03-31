@@ -1,5 +1,6 @@
 #include "imu_app.h"
 #include "timebase.h"
+#include "fall_detect.h"
 
 static imu_measurement_t s_imu_data;
 static uint32_t s_last_send_ms = 0;
@@ -38,6 +39,7 @@ void imu_app_init(void)
 	/* IMU 串口驱动初始化，并主动读取一次版本号 */
 	IMU_UART_Init();
 	IMU_UART_GetVersion();
+	FallDetect_Init();
 	s_last_send_ms = TimeBase_GetMs();
 }
 
@@ -52,6 +54,7 @@ void imu_app_task(void)
 	if ((now_ms - s_last_send_ms) >= 70u) {
 		s_last_send_ms = now_ms;
 		IMU_UART_GetAll(&s_imu_data);
+		FallDetect_Update(&s_imu_data);
 		imu_app_send_measurement(&s_imu_data);
 	}
 }

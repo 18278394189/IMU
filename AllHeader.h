@@ -22,6 +22,7 @@
 #include "usart.h"
 #include "hc05.h"
 #include "timebase.h"
+#include "fall_detect.h"
 #include "led_indicator.h"
 #include "buzzer_control.h"
 

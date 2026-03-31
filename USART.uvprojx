@@ -394,6 +394,16 @@
               <FilePath>.\imu_app.c</FilePath>
             </File>
             <File>
+              <FileName>fall_detect.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\fall_detect.c</FilePath>
+            </File>
+            <File>
+              <FileName>fall_detect.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\fall_detect.h</FilePath>
+            </File>
+            <File>
               <FileName>stm32f10x_it.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\stm32f10x_it.c</FilePath>
